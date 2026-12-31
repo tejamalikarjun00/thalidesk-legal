@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ThaliDesk — Privacy Policy</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; line-height: 1.6; max-width: 760px; margin: 0 auto; padding: 24px 16px; color: #1f2937; background: #fffdf9; }
+    h1, h2 { color: #7c2d12; }
+    h1 { margin-bottom: 4px; }
+    .meta { color: #6b7280; font-size: 14px; margin-bottom: 24px; }
+    a { color: #c2410c; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy for ThaliDesk</h1>
+  <p class="meta">Effective date: December 31, 2026 · App ID: com.aistudio.annaai.ttzhvn</p>
+
+  <p>ThaliDesk ("we", "our", "us") helps restaurants manage QR table ordering, kitchen alerts, bill verification, staff roles, and owner subscriptions. This policy explains what information we collect and how it is used.</p>
+
+  <h2>1. Information We Collect</h2>
+  <ul>
+    <li><strong>Google Sign-In Account Data:</strong> Your Google display name, email address, and unique user ID (via Firebase Authentication) to sign you in and separate restaurant owner, staff, and customer accounts.</li>
+    <li><strong>Owner Phone Number (SMS OTP):</strong> Restaurant owners verify their mobile number using real SMS OTP powered by Firebase Phone Authentication. This number is used for owner verification and security only.</li>
+    <li><strong>Restaurant & Order Data:</strong> Menu items, table orders, kitchen statuses, payment verification notes/references, staff/customer invite codes, and restaurant business details (such as FSSAI/GST info entered by the owner), stored securely in Google Firebase Firestore.</li>
+    <li><strong>Subscriptions:</strong> Paid owner plans are processed entirely by Google Play Billing. We do not collect or store your card, bank, or UPI PIN details.</li>
+    <li><strong>Device Permissions:</strong> Camera access (optional) is used only if scanning QR codes; notification permission (optional) is used for order-ready and subscription alerts.</li>
+  </ul>
+
+  <h2>2. How We Use Information</h2>
+  <ul>
+    <li>To authenticate users and enforce role-based access (Owner, Chef, Biller, Customer).</li>
+    <li>To verify restaurant owners via SMS OTP and keep staff/customer accounts separate from the owner login.</li>
+    <li>To sync orders, kitchen alerts, and billing checks inside each restaurant workspace.</li>
+    <li>To validate and manage Google Play subscription status.</li>
+  </ul>
+
+  <h2>3. Data Sharing & Third-Party Services</h2>
+  <p>We do not sell your personal information. Data is processed using Google services strictly to run the app: Firebase Authentication (Google Sign-In & Phone Auth), Cloud Firestore, Firebase App Check, and Google Play Billing.</p>
+
+  <h2>4. Security & Data Retention</h2>
+  <p>We use HTTPS encryption and Firestore security rules so each restaurant's data is accessible only to its owner and invited active members. Owners can pause or remove staff/customer members and invite codes at any time.</p>
+
+  <h2>5. Account & Data Deletion</h2>
+  <p>To request deletion of your account or associated restaurant data, email us at <a href="mailto:YOUR_SUPPORT_EMAIL">YOUR_SUPPORT_EMAIL</a> from your signed-in Google email address with the subject "ThaliDesk Data Deletion Request". We will process valid requests within 30 days.</p>
+
+  <h2>6. Children's Privacy</h2>
+  <p>ThaliDesk is intended for restaurant operations and general dining orders and is not directed to children under 13.</p>
+
+  <h2>7. Changes & Contact</h2>
+  <p>We may update this policy as features evolve. Updates will be posted on this page. Contact: <a href="mailto:YOUR_SUPPORT_EMAIL">YOUR_SUPPORT_EMAIL</a>.</p>
+</body>
+</html>
